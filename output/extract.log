@@ -178,3 +178,13 @@
 2026-12-15 21:32:17,618 - INFO - opportunities: original=99 duplicates=0 invalid=0 valid=99
 2026-12-15 21:32:17,623 - INFO - orders: original=68 duplicates=0 invalid=0 valid=68
 2026-12-15 21:32:17,636 - INFO - tickets: original=82 duplicates=0 invalid=0 valid=82
+2026-12-15 23:20:21,144 - INFO - leads.csv extracted successfully. Rows: 259
+2026-12-15 23:20:21,161 - INFO - activities.csv extracted successfully. Rows: 963
+2026-12-15 23:20:21,189 - INFO - opportunities.csv extracted successfully. Rows: 99
+2026-12-15 23:20:21,215 - INFO - orders.csv extracted successfully. Rows: 68
+2026-12-15 23:20:21,242 - INFO - tickets.csv extracted successfully. Rows: 82
+2026-12-15 23:20:21,270 - INFO - leads: original=259 duplicates=0 invalid=0 valid=259
+2026-12-15 23:20:21,282 - INFO - activities: original=963 duplicates=6 invalid=0 valid=957
+2026-12-15 23:20:21,296 - INFO - opportunities: original=99 duplicates=0 invalid=0 valid=99
+2026-12-15 23:20:21,301 - INFO - orders: original=68 duplicates=0 invalid=0 valid=68
+2026-12-15 23:20:21,311 - INFO - tickets: original=82 duplicates=0 invalid=0 valid=82
