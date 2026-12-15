@@ -1,0 +1,18 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,lead_score,lifecycle_stage,team,priority,routing_reason
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,650.0,Retail,USA,Partner,lost,2025-11-02,k.dsouza,2.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0034,Sofia,Iyer,sofia.iyer@zen-works-68.example.com,+91 9816095815,Zen Works 68,,Financial Services,United States,Outbound,DISQUALIFIED,2026-05-30,m.chen,20.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,(899) 555-9835,Cedar Works 49,400.0,Financial Services,IN,Webinar,Lost,2025-11-06,s.ali,3.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,40.0,Retail,US,Paid Search,Lost,2026-02-18,s.ali,24.0,Lost,Win-back,Medium,Lead status is lost
+L0087,Sofia,Roy,sofia.roy@north-retail-95.example.com,(245) 555-1201,North Retail 95,,Financial Services,United Kingdom,Webinar,Disqualified,2026-05-09,a.rao,8.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0097,Liam,Müller,liam.muller@orbit-logistics-34.example.com,,Orbit Logistics 34,80.0,Software,India,Website,Disqualified,2026-01-23,s.ali,1.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0099,Priya,Mehta,priya.mehta@north-logistics-51.example.com,+91 9883774469,North Logistics 51,3000.0,Retail,IN,Referral,Disqualified,2025-09-04,,8.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,+91 9865938669,Blue Logistics 89,25.0,Retail,india,Webinar,Lost,2025-08-18,,20.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,12.0,Manufacturing,Germany,Trade Show,Lost,2025-08-16,k.dsouza,24.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0151,Dev,Nguyen,dev.nguyen@pioneer-studio-54.example.com,12345,Pioneer Studio 54,25.0,Retail,IN,Webinar,Disqualified,2026-05-08,,21.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,12345,Nova Finance 35,150.0,Education,United States,Partner,LOST,2025-08-29,,21.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0199,Isha,Fox,isha.fox@bright-studio-37.example.com,(925) 555-3514,Bright Studio 37,40.0,Software,US,Trade Show,Disqualified,2026-06-05,s.ali,20.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0201,Liam,Kapoor,liam.kapoor@cedar-retail-63.example.com,+91 9890956358,Cedar Retail 63,250.0,Financial Services,United Kingdom,Webinar,Disqualified,2025-08-07,s.ali,20.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0215,Dev,Garcia,dev.garcia@zen-finance-35.example.com,12345,Zen Finance 35,25.0,Software,USA,Trade Show,Disqualified,2026-03-08,s.ali,12.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0216,Nina,Brown,nina.brown@orbit-systems-82.example.com,+91 9892466364,Orbit Systems 82,1200.0,Financial Services,UK,Webinar,Disqualified,2026-04-07,k.dsouza,13.0,Lost,Win-back,Medium,All recorded opportunities are closed
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,150.0,Retail,UAE,Webinar,lost,2026-07-29,a.rao,1.0,Lost,Win-back,Medium,Lead status is lost
+L9001,Hana,Patel,HANA.PATEL@BRIGHT-WORKS-57.EXAMPLE.COM,,Bright Works 57,12.0,Manufacturing,Germany,Trade Show,Lost,2026-11-12,k.dsouza,3.0,Lost,Win-back,Medium,Lead status is lost
